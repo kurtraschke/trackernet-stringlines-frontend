@@ -32,7 +32,7 @@
     "@rollup/plugin-dsv": "^4.0.0",
     "@tanstack/eslint-plugin-query": "^5.108.4",
     "@tanstack/eslint-plugin-router": "^1.162.0",
-    "@tanstack/router-plugin": "^1.169.0",
+    "@tanstack/router-plugin": "^1.170.0",
     "@types/mdx": "^2.0.14",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
